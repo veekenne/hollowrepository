@@ -1,16 +1,15 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { withBase, SITE_SUBTITLE } from '../lib/site';
+import { withBase } from '../lib/site';
 ---
 <BaseLayout>
   <section class="home-hero">
     <div class="container home-hero__grid">
       <div class="home-hero__text">
         <h1>Hollow Reign</h1>
-        <p class="home-hero__subtitle">{SITE_SUBTITLE}</p>
         <p class="summary">
-          An accidental queer kid turned fake princess and space pirate changes the
-          Worlds, one lie at a time.
+          An accidental fake princess and space pirate change the Worlds, one lie
+          at a time.
         </p>
         <div class="cta-row">
           <a class="btn btn-primary btn-lg" href={withBase('/chapter-one/')}>Start reading</a>
