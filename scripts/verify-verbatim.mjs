@@ -29,7 +29,8 @@ function words(html) {
       '\n'
     );
   const text = parse(withBreaks).text.replace(/ /g, ' ');
-  return (text.toLowerCase().match(/[\p{L}\p{N}']+/gu) || []);
+  // ψ is the scene divider, not prose; some originals used *** there instead.
+  return (text.toLowerCase().match(/[\p{L}\p{N}']+/gu) || []).filter((w) => w !== 'ψ');
 }
 function multiset(arr) {
   const m = new Map();
