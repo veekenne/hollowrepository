@@ -377,6 +377,9 @@ main {
 .prose .has-text-align-center + .dateline { margin-top: 1.35em; }
 .prose .dateline + :not(.dateline) { margin-top: 2em; }
 
+/* ψ ψ ψ between scenes (class added in Prose.astro). */
+.prose .scene-break { text-align: center; }
+
 /* ---- Page scaffolding ---- */
 .page {
   padding-block: var(--space-7);
