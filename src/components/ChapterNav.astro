@@ -1,13 +1,17 @@
 ---
 import { withBase } from '../lib/site';
 import Icon from './Icon.astro';
-import type { Chapter } from '../lib/content';
+import { volumeName, type Chapter } from '../lib/content';
 
 interface Props {
+  /** Volume of the chapter being read, so links that cross volumes can say so. */
+  volume: number;
   prev: Chapter | null;
   next: Chapter | null;
 }
-const { prev, next } = Astro.props;
+const { volume, prev, next } = Astro.props;
+const label = (c: Chapter) =>
+  c.volume === volume ? c.title : `Volume ${volumeName(c.volume)}, ${c.title}`;
 ---
 <nav class="chapter-nav" aria-label="Chapter navigation">
   {
@@ -16,7 +20,7 @@ const { prev, next } = Astro.props;
         <span class="dir">
           <Icon name="chevron-left" size={16} /> Previous
         </span>
-        <span class="ttl">{prev.title}</span>
+        <span class="ttl">{label(prev)}</span>
       </a>
     ) : (
       <div aria-hidden="true" />
@@ -28,7 +32,7 @@ const { prev, next } = Astro.props;
         <span class="dir">
           Next <Icon name="chevron-right" size={16} />
         </span>
-        <span class="ttl">{next.title}</span>
+        <span class="ttl">{label(next)}</span>
       </a>
     ) : (
       <div aria-hidden="true" />

@@ -14,7 +14,7 @@ of the original writing.
 - **Reads like a book** — turn pages with the on-screen Prev/Next buttons or the **← / →**
   arrow keys; *Continue reading* remembers where you left off.
 - **The whole book** — all 33 Volume One chapters plus the C / D / E♭ interludes, the
-  Table of Contents, and the About the Project & Creator pages.
+  first 17 chapters of Volume Two, the Table of Contents, and the About the Project & Creator pages.
 - **Verbatim** — chapter text is preserved exactly; only site chrome (old Prev/Next links,
   share widgets, illustrations) was regenerated. A checker proves no prose changed.
 - **Fast, responsive, accessible** — static HTML, near-zero JavaScript, WCAG-AA, fully
@@ -79,16 +79,16 @@ npm run verify:verbatim  # assert no prose was added or altered vs. the original
 > C / D / E♭ interludes added, some copy edited). Re-running the migration re-fetches the
 > original WordPress content and would overwrite those edits — only do it for a fresh import.
 
-### Adding a chapter (e.g. Volume Two)
+### Adding a chapter
 
 1. Create `src/book/chapters/<slug>.html` — paragraphs in `<p>`, italics in `<em>`, and
    optional leading `<p class="dateline">…</p>` lines for the in-world date/location.
-2. Add an entry to `src/data/chapters.json`:
+2. Add an entry to `src/data/chapters.json`. Volume Two numbers its chapters from one again,
+   so its slugs start with `volume-two-`, and `numeral` is the numeral the book prints:
    ```json
-   { "slug": "chapter-thirty-four", "number": 34, "title": "Chapter Thirty-Four", "dateline": "", "volume": 2 }
+   { "slug": "volume-two-chapter-one", "number": 1, "numeral": "一", "title": "Chapter One", "dateline": "", "volume": 2 }
    ```
-3. That's it — the reader route, Prev/Next, and the Table of Contents update automatically,
-   and a **Volume Two** section appears once any `volume: 2` chapters exist.
+3. That's it — the reader route, Prev/Next, and the Table of Contents update automatically.
 
 For a lettered interlude (like C / D / E♭), set `"number": null` and `"interlude": true`;
 the Table of Contents shows a ♪ instead of a number.

@@ -373,6 +373,8 @@ main {
   margin: 0;
 }
 .prose .dateline + .dateline { margin-top: 0.1em; }
+/* A new date card after a mid-chapter scene break. */
+.prose .has-text-align-center + .dateline { margin-top: 1.35em; }
 .prose .dateline + :not(.dateline) { margin-top: 2em; }
 
 /* ---- Page scaffolding ---- */

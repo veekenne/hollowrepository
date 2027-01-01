@@ -34,6 +34,8 @@ export interface Chapter {
   slug: string;
   /** Chapter number, or null for lettered interludes (C / D / E♭). */
   number: number | null;
+  /** The numeral as the book prints it (Volume Two uses 一, 二, 三…). Falls back to `number`. */
+  numeral?: string;
   title: string;
   dateline: string;
   volume: number;
@@ -59,6 +61,11 @@ export function getChapterNeighbors(slug: string): { prev: Chapter | null; next:
     prev: i > 0 ? CHAPTERS[i - 1] : null,
     next: i >= 0 && i < CHAPTERS.length - 1 ? CHAPTERS[i + 1] : null,
   };
+}
+
+/** Title for use out of context. Chapter numbers restart each volume, so later volumes say which one. */
+export function fullTitle(c: Chapter): string {
+  return c.volume > 1 ? `Volume ${volumeName(c.volume)}, ${c.title}` : c.title;
 }
 
 export function getPageHtml(slug: string): string {

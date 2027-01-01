@@ -253,5 +253,141 @@
     "title": "Chapter Thirty-Three",
     "dateline": "00:15 · Tuesday the 28th · Lunar 4, Luka 16 · Lumena, Lumeria · The Palace at Lumena – Cloudburst",
     "volume": 1
+  },
+  {
+    "slug": "volume-two-chapter-one",
+    "number": 1,
+    "numeral": "一",
+    "title": "Chapter One",
+    "dateline": "00:10 · Tuesday the 28th · Lunar 4, Luka 16 · Ruins of Greater Vaasa, Lacuna",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-two",
+    "number": 2,
+    "numeral": "二",
+    "title": "Chapter Two",
+    "dateline": "00:45 · Tuesday the 28th · Lunar 4, Luka 16 · Ruins of Greater Vaasa, Lacuna",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-three",
+    "number": 3,
+    "numeral": "三",
+    "title": "Chapter Three",
+    "dateline": "01:20 · Tuesday the 28th · Lunar 4, Luka 16 · Somewhere in the Dimensional Divide · The Neptune’s Rhapsody",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-four",
+    "number": 4,
+    "numeral": "四",
+    "title": "Chapter Four",
+    "dateline": "03:33 · Tuesday the 28th · Lunar 4, Luka 16 · Somewhere in the Dimensional Divide · The Neptune’s Rhapsody",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-five",
+    "number": 5,
+    "numeral": "五",
+    "title": "Chapter Five",
+    "dateline": "15:30 · Monday the 18th · Lunar 5, Luka 16 · North Lumena, Lumeria · Collon Island",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-six",
+    "number": 6,
+    "numeral": "六",
+    "title": "Chapter Six",
+    "dateline": "14:30 · Tuesday the 19th · Lunar 5, Luka 16 · Lumena, Lumeria · The Lumena Correctional Annex",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-seven",
+    "number": 7,
+    "numeral": "七",
+    "title": "Chapter Seven",
+    "dateline": "11:00 · Friday the 22nd · Lunar 5, Luka 16 · Somewhere in the Dimensional Divide · The Neptune’s Rhapsody",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-eight",
+    "number": 8,
+    "numeral": "八",
+    "title": "Chapter Eight",
+    "dateline": "16:30 · Saturday the 23rd · Lunar 5, Luka 16 · Lumena, Lumeria · Cloudburst – The Palace at Lumena",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-nine",
+    "number": 9,
+    "numeral": "九",
+    "title": "Chapter Nine",
+    "dateline": "17:48 · Wednesday the 27th · Lunar 5, Luka 16 · Dili, Aryavarta · Viceroy’s House",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-ten",
+    "number": 10,
+    "numeral": "十",
+    "title": "Chapter Ten",
+    "dateline": "23:40 · Wednesday the 27th · Lunar 5, Luka 16 · Somewhere in the Dimensional Divide · The Neptune’s Rhapsody",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-eleven",
+    "number": 11,
+    "numeral": "十一",
+    "title": "Chapter Eleven",
+    "dateline": "10:00 · Thursday the 28th · Lunar 5, Luka 16 · Dili, Aryavarta · The Royal Residence",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-twelve",
+    "number": 12,
+    "numeral": "十二",
+    "title": "Chapter Twelve",
+    "dateline": "10:00 · Saturday the 30th · Lunar 5, Luka 16 · Dili, Aryavarta · King’s Avenue",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-thirteen",
+    "number": 13,
+    "numeral": "十三",
+    "title": "Chapter Thirteen",
+    "dateline": "08:15 · Sunday the 31st · Lunar 5, Luka 16 · Dili, Aryavarta · Viceroy’s House",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-fourteen",
+    "number": 14,
+    "numeral": "十四",
+    "title": "Chapter Fourteen",
+    "dateline": "22:45 · Sunday the 31st · Lunar 5, Luka 16 · Ruins of Greater Vaasa, Lacuna",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-fifteen",
+    "number": 15,
+    "numeral": "十五",
+    "title": "Chapter Fifteen",
+    "dateline": "19:00 · Monday the 1st · Lunar 6, Luka 16 · Dili, Aryavarta · Viceroy’s House",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-sixteen",
+    "number": 16,
+    "numeral": "十六",
+    "title": "Chapter Sixteen",
+    "dateline": "07:07 · Monday the 8th · Lunar 6, Luka 16 · Dili, Aryavarta · Viceroy’s House",
+    "volume": 2
+  },
+  {
+    "slug": "volume-two-chapter-seventeen",
+    "number": 17,
+    "numeral": "十七",
+    "title": "Chapter Seventeen",
+    "dateline": "00:07 · Tuesday the 9th · Lunar 6, Luka 16 · Dili, Aryavarta · Viceroy’s House",
+    "volume": 2
   }
 ]
