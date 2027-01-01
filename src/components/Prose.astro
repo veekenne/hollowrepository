@@ -6,5 +6,11 @@ interface Props {
   class?: string;
 }
 const { html, class: className } = Astro.props;
+
+// Tag the trident scene dividers so they can be styled, without touching the stored text.
+const body = resolveHtml(html).replace(
+  /<p(?: class="([^"]*)")?>(\s*ψ ψ ψ\s*)<\/p>/g,
+  (_, cls, text) => `<p class="${cls ? `${cls} ` : ''}scene-break">${text}</p>`
+);
 ---
-<div class:list={['prose', className]} set:html={resolveHtml(html)} />
+<div class:list={['prose', className]} set:html={body} />
