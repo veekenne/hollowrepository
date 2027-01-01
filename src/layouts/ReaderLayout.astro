@@ -4,7 +4,7 @@ import Prose from '../components/Prose.astro';
 import ChapterNav from '../components/ChapterNav.astro';
 import Icon from '../components/Icon.astro';
 import { withBase } from '../lib/site';
-import { volumeName, type Chapter } from '../lib/content';
+import { fullTitle, volumeName, type Chapter } from '../lib/content';
 
 interface Props {
   chapter: Chapter;
@@ -16,11 +16,11 @@ interface Props {
 }
 const { chapter, html, prev, next, position, total } = Astro.props;
 const description = chapter.dateline
-  ? `${chapter.title} — ${chapter.dateline}`
-  : `${chapter.title} of Hollow Reign, a queer space saga.`;
+  ? `${fullTitle(chapter)} — ${chapter.dateline}`
+  : `${fullTitle(chapter)} of Hollow Reign, a queer space saga.`;
 const isInterlude = chapter.interlude === true;
 ---
-<BaseLayout title={chapter.title} description={description} type="article">
+<BaseLayout title={fullTitle(chapter)} description={description} type="article">
   <div class="reader-progress" aria-hidden="true"></div>
 
   <div class="reader-toolbar">
@@ -68,14 +68,14 @@ const isInterlude = chapter.interlude === true;
     class:list={['chapter', 'container', isInterlude && 'is-interlude']}
     data-chapter-slug={chapter.slug}
     data-chapter-number={String(chapter.number)}
-    data-chapter-title={chapter.title}
+    data-chapter-title={fullTitle(chapter)}
   >
     <header class="chapter-header">
       <p class="chapter-num">{isInterlude ? 'Interlude' : `Volume ${volumeName(chapter.volume)}`}</p>
       <h1>{chapter.title}</h1>
     </header>
     <Prose html={html} />
-    <ChapterNav prev={prev} next={next} />
+    <ChapterNav volume={chapter.volume} prev={prev} next={next} />
   </article>
 
   <script>

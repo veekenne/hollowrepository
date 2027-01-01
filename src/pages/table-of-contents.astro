@@ -1,34 +1,33 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
-import { CHAPTERS } from '../lib/content';
+import { CHAPTERS, volumeName } from '../lib/content';
 import { withBase } from '../lib/site';
 
-const volumeOne = CHAPTERS.filter((c) => c.volume === 1);
+const volumes = [1, 2].map((n) => ({ n, chapters: CHAPTERS.filter((c) => c.volume === n) }));
 ---
 <PageLayout title="Table of Contents" eyebrow="Read">
   <div class="toc">
-    <section class="toc__volume">
-      <h2>Volume One</h2>
-      <ol class="toc__list">
-        {
-          volumeOne.map((c) => (
-            <li>
-              <a href={withBase(`/${c.slug}/`)}>
-                <span class="toc__num">{c.number ?? '♪'}</span>
-                <span class="toc__title">{c.title}</span>
-                {c.dateline && <span class="toc__dateline">{c.dateline}</span>}
-              </a>
-            </li>
-          ))
-        }
-      </ol>
-    </section>
+    {
+      volumes.map(({ n, chapters }) => (
+        <section class="toc__volume">
+          <h2>Volume {volumeName(n)}</h2>
+          <ol class="toc__list">
+            {chapters.map((c) => (
+              <li>
+                <a href={withBase(`/${c.slug}/`)}>
+                  <span class="toc__num">{c.numeral ?? c.number ?? '♪'}</span>
+                  <span class="toc__title">{c.title}</span>
+                  {c.dateline && <span class="toc__dateline">{c.dateline}</span>}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))
+    }
 
-    <section class="toc__volume">
-      <h2>Volume Two</h2>
-      <div class="notice">
-        <strong>Coming soon.</strong> Volume Two is in the works — check back soon.
-      </div>
-    </section>
+    <div class="notice">
+      <strong>More to come.</strong> Volume Two is still being written — check back soon.
+    </div>
   </div>
 </PageLayout>

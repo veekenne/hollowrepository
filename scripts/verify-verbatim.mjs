@@ -68,6 +68,7 @@ async function run() {
   const rawAlias = { 'e-flat': 'e%e2%99%ad' };
   const chapters = JSON.parse(await readFile(path.join(ROOT, 'src/data/chapters.json'), 'utf8'));
   for (const c of chapters) {
+    if (c.volume !== 1) continue; // only Volume One came from WordPress
     jobs.push({
       kind: 'chapter',
       slug: c.slug,

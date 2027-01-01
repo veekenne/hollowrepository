@@ -3,11 +3,13 @@ import ReaderLayout from '../layouts/ReaderLayout.astro';
 import { CHAPTERS, getChapterHtml, getChapterNeighbors, type Chapter } from '../lib/content';
 
 export function getStaticPaths() {
-  const total = CHAPTERS.length;
-  return CHAPTERS.map((chapter, i) => ({
-    params: { chapter: chapter.slug },
-    props: { chapter, position: i + 1, total },
-  }));
+  return CHAPTERS.map((chapter) => {
+    const volume = CHAPTERS.filter((c) => c.volume === chapter.volume);
+    return {
+      params: { chapter: chapter.slug },
+      props: { chapter, position: volume.indexOf(chapter) + 1, total: volume.length },
+    };
+  });
 }
 
 const { chapter, position, total } = Astro.props as {

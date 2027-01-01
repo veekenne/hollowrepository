@@ -1,8 +1,10 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
+import { withBase } from '../lib/site';
 ---
 <PageLayout title="Volume Two" eyebrow="The Saga Continues">
   <div class="prose">
-    <p>Volume Two will take us through Jane's eyes, coming soon.</p>
+    <p>Volume Two takes us through Jane's eyes.</p>
+    <p><a href={withBase('/volume-two-chapter-one/')}>Begin Chapter One</a></p>
   </div>
 </PageLayout>
