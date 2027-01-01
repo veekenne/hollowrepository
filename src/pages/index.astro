@@ -50,6 +50,14 @@ import { withBase } from '../lib/site';
         <p>The next arc of the saga, where the lies really start to unravel.</p>
         <span class="card-cta">Begin Chapter One →</span>
       </a>
+      {
+        ['Three', 'Four', 'Five', 'Six'].map((n) => (
+          <div class="card">
+            <h3>Volume {n}</h3>
+            <p>Coming Soon</p>
+          </div>
+        ))
+      }
     </div>
   </section>
 
